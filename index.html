@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Game siik numeru</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>🎯 siik numeru</h1>
+    <p>hili numeru hosi 1-100</p>
+
+    <input type="number" id="guess" placeholder="hatama numeru">
+    <button onclick="checkGuess()">Tebak</button>
+
+    <p id="message"></p>
+    <p>Skor: <span id="score">10</span></p>
+
+    <button onclick="restartGame()">🔄 Restart</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
